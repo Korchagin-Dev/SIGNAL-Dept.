@@ -1,0 +1,9 @@
+{
+  "name": "signal-dept",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 generate_site.py",
+    "start": "python3 server.py"
+  }
+}
